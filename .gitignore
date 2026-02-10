@@ -1,0 +1,5 @@
+PowerCalibration/x64/
+.vs/
+.svn/
+x64\Debug/PowerMCS.exe
+x64\Debug/PowerMCS.pdb
